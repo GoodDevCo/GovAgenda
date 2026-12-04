@@ -25,7 +25,7 @@ import { execFileSync } from 'node:child_process';
 
 const DATA_PATH = 'data/topic-archive.json';
 const MEETINGS_PATH = 'data/meetings.json';
-const MODEL = process.env.REFRESH_MODEL || 'claude-sonnet-4-5';
+const MODEL = process.env.REFRESH_MODEL || 'claude-sonnet-5-5';
 const MODE = (process.env.REFRESH_MODE || 'watch').toLowerCase();
 // REFRESH_WINDOW — "YYYY-MM-DD..YYYY-MM-DD". When set, the run stops asking "what is new?" and
 // instead sweeps that closed date range. This is how you recover from an outage: the archive is
