@@ -3,9 +3,9 @@
     "title": "Belle Isle Local Government — Topic Archive",
     "jurisdiction": "City of Belle Isle, FL",
     "schemaVersion": 2,
-    "lastUpdated": "2026-11-30",
+    "lastUpdated": "2026-12-07",
     "note": "Topic-centric historical record. Each topic is a thread with a chronological timeline of meeting events and recorded commissioner remarks. The Monday refresh appends new timeline entries to existing topics (matching by id) and creates new topics as they arise; it also appends a weekly-summary entry to 'weeks'. Prior entries are never edited. Commissioner remarks are summarized/quoted from official meeting minutes; verify against the linked source before relying on exact wording.",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-07"
   },
   "topics": [
     {
@@ -789,6 +789,22 @@
         "City Council meets December 15 at 6:30 PM."
       ],
       "links": []
+    },
+    {
+      "weekOf": "2026-11-30",
+      "label": "Week of Nov 30–Dec 6, 2026",
+      "compiled": "2026-12-07",
+      "intro": "No new official records could be confirmed for this week. The Belle Isle pages I could reach matched what GovAgenda already has on file. I could not open the December 1 City Council agenda or minutes, or the December meeting listings, so nothing is reported for them.",
+      "highlights": [],
+      "notices": [
+        "Already on file and scheduled: Code Enforcement Hearing on Dec 10 (12:00), Budget Committee on Dec 14 (15:00), City Council on Dec 15 (18:30), and Tree Advisory Board on Dec 17 (18:30)."
+      ],
+      "links": [
+        {
+          "label": "City meetings calendar →",
+          "url": "https://www.belleislefl.gov/meetings"
+        }
+      ]
     }
   ]
 }
