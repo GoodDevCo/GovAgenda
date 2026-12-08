@@ -2,7 +2,7 @@
   "meta": {
     "jurisdiction": "City of Belle Isle, FL",
     "schemaVersion": 1,
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-08",
     "calendarUrl": "https://www.belleislefl.gov/meetings",
     "clerk": {
       "email": "cityclerk@belleislefl.gov",
@@ -108,7 +108,7 @@
       }
     ],
     "defaultLocation": "Belle Isle City Hall Chambers, 1600 Nela Ave, Belle Isle, FL 32809",
-    "lastSynced": "2026-12-04"
+    "lastSynced": "2026-12-08"
   },
   "meetings": [
     {
@@ -1162,6 +1162,27 @@
       "dateLabel": "July 21, 2026"
     },
     {
+      "id": "2026-07-28-special-events-event",
+      "date": "2026-07-28",
+      "time": "12:00",
+      "timeConfirmed": true,
+      "body": "Special Events Committee",
+      "kind": "Event",
+      "title": "Special Events Committee - Paddle the Chain - Canceled",
+      "status": "canceled",
+      "confirmed": true,
+      "source": "official-calendar",
+      "location": "Belle Isle City Hall Chambers, 1600 Nela Ave, Belle Isle, FL 32809",
+      "agendaUrl": null,
+      "packetUrl": null,
+      "minutesUrl": null,
+      "videoUrl": null,
+      "topicIds": [],
+      "note": "Listed by the city as canceled.",
+      "calendarUrl": "https://www.belleislefl.gov/meetings",
+      "dateLabel": "July 28, 2026"
+    },
+    {
       "id": "2026-07-28-planning-zoning",
       "date": "2026-07-28",
       "time": "18:30",
@@ -1204,6 +1225,27 @@
       "calendarUrl": "https://www.belleislefl.gov/meetings",
       "timeConfirmed": true,
       "dateLabel": "August 4, 2026"
+    },
+    {
+      "id": "2026-08-06-special-events",
+      "date": "2026-08-06",
+      "time": "18:00",
+      "timeConfirmed": true,
+      "body": "Special Events Committee",
+      "kind": "Regular",
+      "title": "Special Events Committee Meeting",
+      "status": "held",
+      "confirmed": true,
+      "source": "official-calendar",
+      "location": "Belle Isle City Hall Chambers, 1600 Nela Ave, Belle Isle, FL 32809",
+      "agendaUrl": null,
+      "packetUrl": null,
+      "minutesUrl": null,
+      "videoUrl": null,
+      "topicIds": [],
+      "note": "",
+      "calendarUrl": "https://www.belleislefl.gov/meetings",
+      "dateLabel": "August 6, 2026"
     },
     {
       "id": "2026-08-10-budget-committee",
@@ -1338,6 +1380,28 @@
       "body": "Planning & Zoning Board",
       "kind": "Regular",
       "title": "Planning & Zoning Board Meeting",
+      "status": "canceled",
+      "confirmed": true,
+      "source": "official-calendar",
+      "location": "Belle Isle City Hall Chambers, 1600 Nela Ave, Belle Isle, FL 32809",
+      "agendaUrl": null,
+      "packetUrl": null,
+      "minutesUrl": null,
+      "videoUrl": null,
+      "topicIds": [],
+      "note": "Listed by the city as canceled.",
+      "calendarUrl": "https://www.belleislefl.gov/meetings",
+      "timeConfirmed": true,
+      "dateLabel": "August 25, 2026"
+    },
+    {
+      "id": "2026-08-26-special-events",
+      "date": "2026-08-26",
+      "time": "18:00",
+      "timeConfirmed": true,
+      "body": "Special Events Committee",
+      "kind": "Regular",
+      "title": "Special Events Committee Meeting",
       "status": "held",
       "confirmed": true,
       "source": "official-calendar",
@@ -1349,8 +1413,7 @@
       "topicIds": [],
       "note": "",
       "calendarUrl": "https://www.belleislefl.gov/meetings",
-      "timeConfirmed": true,
-      "dateLabel": "August 25, 2026"
+      "dateLabel": "August 26, 2026"
     },
     {
       "id": "2026-09-01-city-council-trim",
