@@ -39,6 +39,8 @@ concurrency:
 jobs:
   refresh-and-deploy:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
 
@@ -173,6 +175,12 @@ jobs:
         with:
           path: ./public
 
+  # Separate job, like deploy.yml: deploying in the same job as the upload raced
+  # GitHub's artifact listing ("No artifacts named github-pages") on 12/4 and 12/7.
+  deploy:
+    needs: refresh-and-deploy
+    if: needs.refresh-and-deploy.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    steps:
       - id: deployment
-        if: steps.commit.outputs.changed == 'true'
         uses: actions/deploy-pages@v4
