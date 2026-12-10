@@ -67,7 +67,7 @@ jobs:
         if: steps.mode.outputs.mode == 'weekly'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/reconcile.mjs
+        run: node scripts/reconcile.mjs --apply
 
       - name: Research + merge (append-only)
         env:

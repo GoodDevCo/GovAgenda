@@ -15,7 +15,7 @@
 //   node scripts/reconcile.mjs             — real run (needs network + optionally GITHUB_TOKEN)
 //   node scripts/reconcile.mjs --selftest  — offline, assertion-based, no network
 
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 
 const CALENDAR_URL = 'https://www.belleislefl.gov/meetings';
 const MEETINGS_PATH = 'data/meetings.json';
@@ -89,8 +89,18 @@ export function parseCalendarLines(lines) {
 
 // --- diff ----------------------------------------------------------------------------
 //
-// Matches on DATE ONLY, deliberately — no fuzzy title matching. A checker that guesses
-// can be wrong in the same confident way the pipeline was.
+// Matches on DATE, narrowed to the record with the EXACT same title when one exists — no
+// fuzzy matching. A checker that guesses can be wrong in the same confident way the
+// pipeline was. (Date-only flagged every meeting sharing a day with a canceled one.)
+
+const sameTitle = (a, b) => a.trim().toLowerCase() === b.trim().toLowerCase();
+
+// The registry records an explicit city marker refers to: the exact-title match, or every
+// record that day when none matches (reported, never auto-fixed).
+function markerTargets(row, local) {
+  const exact = local.filter((m) => sameTitle(m.title, row.title));
+  return exact.length ? exact : local;
+}
 
 export function diff(cityRows, localMeetings) {
   const findings = [];
@@ -107,14 +117,14 @@ export function diff(cityRows, localMeetings) {
       continue;
     }
     if (row.marker === 'canceled') {
-      const wrong = local.filter((m) => m.status !== 'canceled');
+      const wrong = markerTargets(row, local).filter((m) => m.status !== 'canceled');
       for (const m of wrong) {
         findings.push(
           `FALSE STATUS — ${row.date} "${m.title}": registry says "${m.status}", city says Canceled.`
         );
       }
     } else if (row.marker === 'rescheduled') {
-      const wrong = local.filter((m) => m.status !== 'rescheduled');
+      const wrong = markerTargets(row, local).filter((m) => m.status !== 'rescheduled');
       for (const m of wrong) {
         findings.push(
           `FALSE STATUS — ${row.date} "${m.title}": registry says "${m.status}", city says Rescheduled to ${row.target}.`
@@ -124,6 +134,23 @@ export function diff(cityRows, localMeetings) {
     // No marker on the city's row → nothing to flag, whatever the registry says.
   }
   return findings;
+}
+
+// --apply: copy the city's explicit Canceled/Rescheduled marker onto the one registry
+// record with the exact same date and title. sync-meetings turns every past "scheduled"
+// into "held", so without this a canceled meeting is published as held forever.
+// Anything ambiguous is left alone and stays in the report.
+export function applyMarkers(cityRows, localMeetings) {
+  const changed = [];
+  for (const row of cityRows) {
+    if (!row.marker) continue;
+    const hits = localMeetings.filter((m) => m.date === row.date && sameTitle(m.title, row.title));
+    if (hits.length !== 1 || hits[0].status === row.marker) continue;
+    hits[0].status = row.marker;
+    if (row.target && !hits[0].note) hits[0].note = `Rescheduled to ${row.target} (city calendar).`;
+    changed.push(`${row.date} "${row.title}" → ${row.marker}`);
+  }
+  return changed;
 }
 
 // --- GitHub issue sync -----------------------------------------------------------------
@@ -204,7 +231,15 @@ async function main() {
     return;
   }
 
-  const { meetings } = JSON.parse(readFileSync(MEETINGS_PATH, 'utf8'));
+  const reg = JSON.parse(readFileSync(MEETINGS_PATH, 'utf8'));
+  const { meetings } = reg;
+  if (process.argv.includes('--apply')) {
+    const changed = applyMarkers(cityRows, meetings);
+    if (changed.length) {
+      writeFileSync(MEETINGS_PATH, JSON.stringify(reg, null, 2) + '\n');
+      for (const c of changed) console.log(`  applied: ${c}`);
+    }
+  }
   const findings = diff(cityRows, meetings);
 
   if (findings.length === 0) {
@@ -270,6 +305,29 @@ function selftest() {
     [{ date: '2026-02-03', title: 'City Council Meeting', status: 'held' }]
   );
   check('does not flag a normal match', clean.length === 0);
+
+  // must-NOT-flag: a held meeting sharing a day with a different, canceled one.
+  const sharedDay = [
+    { date: '2026-09-10', title: 'Code Enforcement Hearing', status: 'canceled' },
+    { date: '2026-09-10', title: 'Tree Advisory Board Meeting', status: 'held' },
+  ];
+  const cityDay = [
+    { date: '2026-09-10', title: 'Code Enforcement Hearing', marker: 'canceled', target: null },
+    { date: '2026-09-10', title: 'Tree Advisory Board Meeting', marker: null, target: null },
+  ];
+  check('does not flag a neighbour of a canceled meeting', diff(cityDay, sharedDay).length === 0);
+
+  // --apply fixes only the exact-title record.
+  const toFix = [
+    { date: '2026-12-01', title: 'City Council Meeting', status: 'held', note: '' },
+    { date: '2026-12-01', title: 'Budget Committee Meeting', status: 'held', note: '' },
+  ];
+  const applied = applyMarkers(
+    [{ date: '2026-12-01', title: 'City Council Meeting', marker: 'canceled', target: null }],
+    toFix
+  );
+  check('apply marks the canceled meeting', applied.length === 1 && toFix[0].status === 'canceled');
+  check('apply leaves the other meeting alone', toFix[1].status === 'held');
 
   if (failures > 0) {
     console.error(`${failures} selftest failure(s).`);
