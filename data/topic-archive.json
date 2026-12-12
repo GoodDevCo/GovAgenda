@@ -3,9 +3,9 @@
     "title": "Belle Isle Local Government — Topic Archive",
     "jurisdiction": "City of Belle Isle, FL",
     "schemaVersion": 2,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-12",
     "note": "Topic-centric historical record. Each topic is a thread with a chronological timeline of meeting events and recorded commissioner remarks. The Monday refresh appends new timeline entries to existing topics (matching by id) and creates new topics as they arise; it also appends a weekly-summary entry to 'weeks'. Prior entries are never edited. Commissioner remarks are summarized/quoted from official meeting minutes; verify against the linked source before relying on exact wording.",
-    "lastChecked": "2026-12-11"
+    "lastChecked": "2026-12-12"
   },
   "topics": [
     {
@@ -575,6 +575,41 @@
           "links": [
             {
               "label": "Sep 9 agenda packet →",
+              "url": "https://mccmeetings.blob.core.usgovcloudapi.net/bifl-pubu/MEET-Packet-ebd6e2710edd4201a7435b95041ce3f1.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res-26-07-law-enforcement-trust-fund",
+      "title": "Law Enforcement Trust Fund (Police Forfeiture Proceeds)",
+      "docType": "Resolution",
+      "docNum": "26-07",
+      "category": "Public Safety",
+      "status": "On agenda",
+      "statusClass": "s-amber",
+      "pinned": false,
+      "updated": "2026-09-09",
+      "summary": "On July 21, 2026, Council voted 6-0 to deposit $20,754 in seized funds into the city's Law Enforcement Trust Fund. At the Sept. 9, 2026 hearing, Resolution 26-07 (establishing the Law Enforcement Trust Fund as a special revenue fund under Section 932.7055, Florida Statutes) was before Council, and a motion to approve it was made.",
+      "whatThisMeans": "The official documents confirm that on July 21 Council approved depositing $20,754 in funds seized in a narcotics case into the city's Law Enforcement Trust Fund. They also confirm that Resolution 26-07, which formally sets up that fund, was before Council on Sept. 9 and that a motion to approve it was made. The excerpt reviewed does not show the final vote on Resolution 26-07, so its adoption is not confirmed here. The Police Chief told Council the fund is needed so forfeiture money can be properly deposited and spent. State law limits what the money can be used for and requires part of it to go to charities. The documents reviewed do not show a change to residents' taxes or fees.",
+      "timeline": [
+        {
+          "date": "2026-09-09",
+          "dateLabel": "Sep 9, 2026",
+          "meeting": "City Council (First Budget Hearing)",
+          "event": "Resolution 26-07 (establishing the Law Enforcement Trust Fund) before Council; motion to approve made",
+          "detail": "Resolution 26-07 would establish the Law Enforcement Trust Fund as a special revenue fund under Section 932.7055, Florida Statutes. Chief Grimm confirmed that establishing the fund would allow current and future forfeiture proceeds to be deposited properly and that it was required before the funds could be spent. Comm. Bobrowski moved to approve the resolution. The vote result was not visible in the portion of the packet reviewed.",
+          "remarks": [
+            {
+              "who": "Chief Grimm",
+              "role": "Police Chief",
+              "text": "Said the proceeds must be placed in a specific law enforcement fund and cannot simply be distributed by percentage or placed in another general-purpose fund."
+            }
+          ],
+          "links": [
+            {
+              "label": "Sep 9 hearing packet →",
               "url": "https://mccmeetings.blob.core.usgovcloudapi.net/bifl-pubu/MEET-Packet-ebd6e2710edd4201a7435b95041ce3f1.pdf"
             }
           ]
