@@ -108,7 +108,7 @@
       }
     ],
     "defaultLocation": "Belle Isle City Hall Chambers, 1600 Nela Ave, Belle Isle, FL 32809",
-    "lastSynced": "2026-12-12"
+    "lastSynced": "2026-12-14"
   },
   "meetings": [
     {
@@ -1478,7 +1478,8 @@
       "topicIds": [
         "fy27-budget-millage",
         "ord-26-04-artificial-turf",
-        "res-26-07-law-enforcement-trust-fund"
+        "res-26-07-law-enforcement-trust-fund",
+        "res-26-11-fy26-budget-amendment"
       ],
       "note": "",
       "calendarUrl": "https://www.belleislefl.gov/meetings",
@@ -1674,7 +1675,8 @@
         "ord-26-03-lot-splits",
         "ord-26-04-artificial-turf",
         "ord-26-05-fire-assessment",
-        "pine-castle-es-site"
+        "pine-castle-es-site",
+        "res-26-16-personnel-policies"
       ],
       "note": "",
       "calendarUrl": "https://www.belleislefl.gov/meetings",
@@ -2959,6 +2961,27 @@
       "videoUrl": null,
       "topicIds": [],
       "note": "Expected from the regular schedule (2nd Thursday, 12:00 PM). Not yet posted on the city’s calendar — confirm before attending.",
+      "calendarUrl": "https://www.belleislefl.gov/meetings"
+    },
+    {
+      "id": "2027-06-14-budget-committee-expected",
+      "date": "2027-06-14",
+      "dateLabel": "June 14, 2027",
+      "time": "15:00",
+      "timeConfirmed": false,
+      "body": "Budget Committee",
+      "kind": "Regular",
+      "title": "Budget Committee Meeting",
+      "status": "scheduled",
+      "confirmed": false,
+      "source": "projected",
+      "location": "Belle Isle City Hall Chambers, 1600 Nela Ave, Belle Isle, FL 32809",
+      "agendaUrl": null,
+      "packetUrl": null,
+      "minutesUrl": null,
+      "videoUrl": null,
+      "topicIds": [],
+      "note": "Expected from the regular schedule (2nd Monday, 3:00 PM). Not yet posted on the city’s calendar — confirm before attending.",
       "calendarUrl": "https://www.belleislefl.gov/meetings"
     }
   ]

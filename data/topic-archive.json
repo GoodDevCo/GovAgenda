@@ -3,9 +3,9 @@
     "title": "Belle Isle Local Government — Topic Archive",
     "jurisdiction": "City of Belle Isle, FL",
     "schemaVersion": 2,
-    "lastUpdated": "2026-12-12",
+    "lastUpdated": "2026-12-14",
     "note": "Topic-centric historical record. Each topic is a thread with a chronological timeline of meeting events and recorded commissioner remarks. The Monday refresh appends new timeline entries to existing topics (matching by id) and creates new topics as they arise; it also appends a weekly-summary entry to 'weeks'. Prior entries are never edited. Commissioner remarks are summarized/quoted from official meeting minutes; verify against the linked source before relying on exact wording.",
-    "lastChecked": "2026-12-13"
+    "lastChecked": "2026-12-14"
   },
   "topics": [
     {
@@ -615,6 +615,64 @@
           ]
         }
       ]
+    },
+    {
+      "id": "res-26-16-personnel-policies",
+      "title": "Personnel Policies Amendment & Police Pay Plan (Resolution 26-16)",
+      "docType": "Resolution",
+      "docNum": "26-16",
+      "category": "Governance",
+      "status": "On agenda",
+      "statusClass": "s-amber",
+      "pinned": false,
+      "updated": "2026-10-06",
+      "summary": "Resolution 26-16 would amend the City of Belle Isle personnel policies and procedures and supersede the remaining provisions of the Police Pay Plan. It appeared on the City Council agenda packet that also lists the FY 2026/2027 fee schedule and the Pine Castle ES site purchase consideration.",
+      "whatThisMeans": "The posted agenda packet confirms the City Council was scheduled to consider a resolution changing city personnel policies and replacing the rest of the Police Pay Plan. The packet's budget material notes a 2.5% cost-of-living adjustment for full-time employees (described as approved at the August 20, 2026 meeting) and a crossing guard rate increase from $17.50 to $20.00 per hour. This packet alone does not show how the Council voted on Resolution 26-16, and minutes were not found, so the outcome is not confirmed here.",
+      "timeline": [
+        {
+          "date": "2026-10-06",
+          "dateLabel": "Oct 6, 2026",
+          "meeting": "City Council",
+          "event": "Resolution 26-16 on the consent agenda",
+          "detail": "The agenda packet lists Resolution 26-16 under Consent Items. It would amend the City's personnel policies and procedures and supersede the remaining provisions of the Police Pay Plan. The same packet lists approval of the FY 2026/2027 Fee Schedule as a consent item. No official minutes showing the vote were located.",
+          "remarks": [],
+          "links": [
+            {
+              "label": "Oct 6 agenda packet →",
+              "url": "https://mccmeetings.blob.core.usgovcloudapi.net/bifl-pubu/MEET-Packet-1f92f9b8ebbf44fa835941fcf3e7b98e.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res-26-11-fy26-budget-amendment",
+      "title": "FY2025-26 Budget Amendment (Resolution 26-11)",
+      "docType": "Resolution",
+      "docNum": "26-11",
+      "category": "Budget",
+      "status": "On agenda",
+      "statusClass": "s-amber",
+      "pinned": false,
+      "updated": "2026-09-09",
+      "summary": "Resolution 26-11 would amend the City's budget for the fiscal year that began October 1, 2025 and ended September 30, 2026, as set out in an attached schedule. It was part of the materials for the September 9, 2026 first public budget hearing meeting.",
+      "whatThisMeans": "The city's meeting materials confirm a resolution to change the FY2025-26 budget was prepared for the September 9, 2026 City Council meeting. The resolution cites a Florida law requiring some budget amendments to be adopted the same way as the original budget. The materials reviewed do not include minutes showing how the Council voted, so whether it passed is not confirmed here. The specific dollar changes are in the resolution's Attachment A, which was not reviewed in detail.",
+      "timeline": [
+        {
+          "date": "2026-09-09",
+          "dateLabel": "Sep 9, 2026",
+          "meeting": "City Council (First Budget Hearing)",
+          "event": "Resolution 26-11 included in meeting materials",
+          "detail": "The resolution amends the FY2025-26 budget as set out in Attachment A and says it takes effect upon adoption. The text cites Section 166.241(9)(c), Florida Statutes. No official minutes confirming the vote were located.",
+          "remarks": [],
+          "links": [
+            {
+              "label": "Sep 9 agenda packet →",
+              "url": "https://mccmeetings.blob.core.usgovcloudapi.net/bifl-pubu/MEET-Packet-ebd6e2710edd4201a7435b95041ce3f1.pdf"
+            }
+          ]
+        }
+      ]
     }
   ],
   "weeks": [
@@ -833,6 +891,33 @@
       "highlights": [],
       "notices": [
         "Already on file and scheduled: Code Enforcement Hearing on Dec 10 (12:00), Budget Committee on Dec 14 (15:00), City Council on Dec 15 (18:30), and Tree Advisory Board on Dec 17 (18:30)."
+      ],
+      "links": [
+        {
+          "label": "City meetings calendar →",
+          "url": "https://www.belleislefl.gov/meetings"
+        }
+      ]
+    },
+    {
+      "weekOf": "2026-12-07",
+      "label": "Week of Dec 7–13, 2026",
+      "compiled": "2026-12-14",
+      "intro": "No new City Council agendas, minutes, or adopted ordinances for this week were found on the city's official sites. Two previously unlisted items from fall 2026 meeting packets were added to the tracker.",
+      "highlights": [
+        {
+          "topicId": "res-26-16-personnel-policies",
+          "line": "Resolution 26-16 (personnel policies and Police Pay Plan) appears on the Oct 6 agenda packet; the vote is not confirmed in the documents found."
+        },
+        {
+          "topicId": "res-26-11-fy26-budget-amendment",
+          "line": "Resolution 26-11, amending the FY2025-26 budget, was part of the Sept 9 budget hearing materials; the vote is not confirmed in the documents found."
+        }
+      ],
+      "notices": [
+        "Budget Committee meets Dec 14 at 3:00 pm.",
+        "City Council regular meeting is scheduled Dec 15 at 6:30 pm.",
+        "Tree Advisory Board meets Dec 17 at 6:30 pm."
       ],
       "links": [
         {
