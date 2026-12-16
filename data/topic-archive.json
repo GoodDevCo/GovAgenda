@@ -306,12 +306,12 @@
       "id": "flock-cameras",
       "title": "Flock Safety Camera Expansion",
       "category": "Public Safety",
-      "status": "Approved (90-day eval)",
-      "statusClass": "s-teal",
+      "status": "Not renewed",
+      "statusClass": "s-slate",
       "pinned": false,
-      "updated": "2026-06-16",
-      "summary": "13 Condor pan-tilt-zoom cameras at $52,000/year, approved June 16 (6-0) with a 90-day evaluation period. Commissioners raised privacy questions about cameras in parks and continuous recording.",
-      "whatThisMeans": "The city approved adding 13 license-plate-reading cameras (Flock Safety 'Condor' cameras) around Belle Isle, at a cost of about $52,000 a year, on a unanimous 6-0 vote June 16. The approval includes a 90-day evaluation period before it becomes permanent. Commissioners raised questions about cameras placed in parks and whether they record continuously — police confirmed the cameras record at all times and there is no dedicated staff reviewing the footage. Residents can view what the cameras have captured via Flock's public transparency portal.",
+      "updated": "2026-12-15",
+      "summary": "Approved June 16 (6-0) for 13 cameras at $52,000/year with a 90-day evaluation; on Dec 15 the council voted not to renew the Flock contract.",
+      "whatThisMeans": "The city approved adding 13 license-plate-reading cameras (Flock Safety 'Condor' cameras) around Belle Isle, at a cost of about $52,000 a year, on a unanimous 6-0 vote June 16. The approval includes a 90-day evaluation period before it becomes permanent. Commissioners raised questions about cameras placed in parks and whether they record continuously — police confirmed the cameras record at all times and there is no dedicated staff reviewing the footage. Residents can view what the cameras have captured via Flock's public transparency portal. On December 15 the council voted not to renew the Flock contract, so the cameras are set to go away. Vote count and details will be added from the minutes.",
       "timeline": [
         {
           "date": "2026-06-16",
@@ -344,6 +344,20 @@
             {
               "label": "Flock transparency portal →",
               "url": "https://transparency.flocksafety.com/belle-isle-fl-pd"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "dateLabel": "Dec 15, 2026",
+          "meeting": "City Council",
+          "event": "Voted not to renew",
+          "detail": "Council voted not to renew the Flock Safety camera agreement. Vote tally and remarks pending official minutes.",
+          "remarks": [],
+          "links": [
+            {
+              "label": "Meeting video (Facebook) →",
+              "url": "https://www.facebook.com/share/v/19JEvQmv8F/"
             }
           ]
         }

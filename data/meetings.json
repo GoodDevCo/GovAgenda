@@ -2348,8 +2348,10 @@
       "agendaUrl": null,
       "packetUrl": null,
       "minutesUrl": null,
-      "videoUrl": null,
-      "topicIds": [],
+      "videoUrl": "https://www.facebook.com/share/v/19JEvQmv8F/",
+      "topicIds": [
+        "flock-cameras"
+      ],
       "note": "",
       "calendarUrl": "https://www.belleislefl.gov/meetings",
       "dateLabel": "December 15, 2026"
