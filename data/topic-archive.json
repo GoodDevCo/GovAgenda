@@ -3,9 +3,9 @@
     "title": "Belle Isle Local Government — Topic Archive",
     "jurisdiction": "City of Belle Isle, FL",
     "schemaVersion": 2,
-    "lastUpdated": "2026-12-14",
+    "lastUpdated": "2026-12-21",
     "note": "Topic-centric historical record. Each topic is a thread with a chronological timeline of meeting events and recorded commissioner remarks. The Monday refresh appends new timeline entries to existing topics (matching by id) and creates new topics as they arise; it also appends a weekly-summary entry to 'weeks'. Prior entries are never edited. Commissioner remarks are summarized/quoted from official meeting minutes; verify against the linked source before relying on exact wording.",
-    "lastChecked": "2026-12-20"
+    "lastChecked": "2026-12-21"
   },
   "topics": [
     {
@@ -937,6 +937,25 @@
         {
           "label": "City meetings calendar →",
           "url": "https://www.belleislefl.gov/meetings"
+        }
+      ]
+    },
+    {
+      "weekOf": "2026-12-14",
+      "label": "Week of Dec 14–20, 2026",
+      "compiled": "2026-12-21",
+      "intro": "No new official agendas, minutes, packets or calendar changes were found this week beyond what GovAgenda already has on file. The City Council's Dec 15 vote on the Flock camera program is already recorded.",
+      "highlights": [
+        {
+          "topicId": "flock-cameras",
+          "line": "The City Council voted on Dec 15 not to renew the Flock Safety camera program. This is already on file, and no new official documents were found this run."
+        }
+      ],
+      "notices": [],
+      "links": [
+        {
+          "label": "City Council page →",
+          "url": "https://www.belleislefl.gov/citycouncil"
         }
       ]
     }
